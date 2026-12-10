@@ -110,11 +110,11 @@ Giờ tính từ lúc bắt đầu buổi; theo tài liệu CS9 là 09:00–13:0
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai, "1 việc" là gì -->
-- Nguồn số liệu: <!-- Điền: "Dự án của nhóm" hoặc "Đề bài 1 · SổSạch" / "Đề bài 2 · ChấmNhanh" / "Đề bài 3 · ShopViết" -->
+- Họ và tên: Phạm Việt Hưng
+- Mã học viên: 2A202603370
+- Lớp: K5-L3A Track 1
+- Sản phẩm AI: Owlly · ScholarHub AI (P-080) — nền tảng quản trị học liệu đa phương thức, kiểm duyệt HITL và trợ giảng AI Socratic có trích dẫn nguồn cho khoa/trường đại học; một việc là trả lời 1 câu hỏi học thuật có trích dẫn nguồn đã duyệt hoặc gợi mở Socratic.
+- Nguồn số liệu: Dự án của nhóm (kết hợp số đo thực tế P-080 và lộ trình Ngày 23)
 
 | Phần | Ở đâu |
 |---|---|
